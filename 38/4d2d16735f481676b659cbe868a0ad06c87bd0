@@ -1,0 +1,31 @@
+README.md
+  s_28a2471da55304::t_9a2a0b40e951d2 123
+  s_28a2471da55304::t_cd81492e8a158f 120-122
+  s_28a2471da55304::t_1eff560b1dbab6 124-125
+README_CN.md
+  s_28a2471da55304::t_9a2a0b40e951d2 123
+  s_28a2471da55304::t_3bc1a976dc21c5 120-122
+  s_28a2471da55304::t_d98137aaf5575a 124-125
+.gitignore
+  s_28a2471da55304::t_977d3e4126eef9 1-5
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.0",
+  "base_commit_sha": "384d2d16735f481676b659cbe868a0ad06c87bd0",
+  "prompts": {},
+  "sessions": {
+    "s_28a2471da55304": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297f4-1ee5-75a2-a918-9ab4cf37de5d",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xinyuanzhu <zhuxinyuan.zxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_977d3e4126eef9": 4,
+    "t_9a2a0b40e951d2": 3
+  }
+}
