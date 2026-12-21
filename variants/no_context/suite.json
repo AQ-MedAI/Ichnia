@@ -1,0 +1,12 @@
+{
+  "suite": "bc",
+  "run_name": "ichnia-bc-no_context-100",
+  "question_count": 100,
+  "slots": 4,
+  "variant": "no_context",
+  "benchmark": "browsecomp",
+  "dataset_sha256": "d4e711d0b932feca769ef0976cb811e02984834a25ecba219e2b7c6bc57f450a",
+  "search_backend": "jina",
+  "concurrency": 72,
+  "jina_response_adapter": "jina-json-list-to-text-v1"
+}

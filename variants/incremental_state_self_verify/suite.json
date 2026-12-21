@@ -1,0 +1,22 @@
+{
+  "suite": "bc",
+  "run_name": "ichnia-bc-incremental_state_self_verify-100",
+  "question_count": 100,
+  "slots": 4,
+  "variant": "incremental_state_self_verify",
+  "benchmark": "browsecomp",
+  "dataset_sha256": "d4e711d0b932feca769ef0976cb811e02984834a25ecba219e2b7c6bc57f450a",
+  "search_backend": "jina",
+  "concurrency": 72,
+  "jina_response_adapter": "jina-json-list-to-text-v1",
+  "self_verification": {
+    "enabled": true,
+    "max_reanswer_attempts": 3,
+    "max_answer_attempts": 4,
+    "forced_final_choice": true,
+    "selection_max_attempts": 3,
+    "selection_max_output_tokens": 8192,
+    "selection_tools_enabled": false
+  },
+  "harness_revision": "forced-final-choice-v2"
+}

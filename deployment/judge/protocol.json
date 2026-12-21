@@ -1,0 +1,23 @@
+{
+  "name": "browsecomp-judge-fixed",
+  "benchmark": "browsecomp",
+  "endpoint": "http://127.0.0.1:8166/v1/chat/completions",
+  "request": {
+    "model": "ichnia-judge",
+    "reasoning_effort": "none",
+    "temperature": 0,
+    "max_completion_tokens": 4096,
+    "n": 1
+  },
+  "accepted_response_models": ["ichnia-judge"],
+  "prompt_file": "prompt.txt",
+  "prompt_sha256": "e71aaf718b4e387658715e0281f998769828a1a850495570b07fde1ad6091aaa",
+  "prediction_policy": "literal saved final answer; no rewriting or EM shortcut",
+  "judge_policy": "first complete valid verdict; no voting or score-based retries",
+  "cache_policy": "exact benchmark, task_id, question, ground_truth, prediction and protocol hash",
+  "parser": "one anchored correct yes/no line; require extracted_final_answer, reasoning, confidence; finish_reason=stop",
+  "timeout_seconds": 180,
+  "max_attempts": 6,
+  "concurrency": 100,
+  "requests_per_minute": 1000
+}
