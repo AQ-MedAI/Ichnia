@@ -10,6 +10,7 @@
   <h3>从通用到医学的深度研究智能体</h3>
 
   <p>
+    <a href="https://arxiv.org/abs/2612.34550"><img alt="Paper on arXiv" src="https://img.shields.io/badge/arXiv-2612.34550-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
     <a href="https://huggingface.co/AQ-MedAI/Ichnia"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/Model-AQ--MedAI%2FIchnia-1677FF?style=flat-square&logo=huggingface&logoColor=white"></a>
     <a href="https://huggingface.co/datasets/AQ-MedAI/Ichnia-base-dataset"><img alt="Dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Ichnia--base--dataset-0EA5E9?style=flat-square&logo=huggingface&logoColor=white"></a>
     <img alt="Python 3.12+" src="https://img.shields.io/badge/Python-3.12%2B-334155?style=flat-square&logo=python&logoColor=white">
@@ -46,6 +47,7 @@
 
 | 资源模块 | 内容说明 | 获取方式 |
 | --- | --- | --- |
+| **技术报告** | Ichnia: From General to Medical Deep Research | [arXiv:2612.34550](https://arxiv.org/abs/2612.34550) |
 | **Ichnia-base 模型权重** | 基于 `Qwen3.6-35B-A3B` 的 35B-A3B 通用深度研究模型 | [Hugging Face](https://huggingface.co/AQ-MedAI/Ichnia) · [下载说明](ckpt/README_CN.md) |
 | **研究轨迹数据集** | `6,309` 条多步工具调用研究轨迹（共 `9,572` 个上下文片段），标准 OpenAI / Qwen JSONL 格式 | [Hugging Face](https://huggingface.co/datasets/AQ-MedAI/Ichnia-base-dataset) · [格式说明](data/README_CN.md) |
 | **智能体运行时与评测框架** | 共享运行时、检索与阅读工具、本地 vLLM 与远程 API 评测脚本、自动判分与离线测试 | 本仓库（[`harness/`](harness/)、[`deployment/`](deployment/)） |
@@ -115,11 +117,13 @@ python3 deployment/serve_and_roll.py --node-rank 0
 如果 Ichnia 对您的研究有所帮助，欢迎引用我们的技术报告：
 
 ```bibtex
-@techreport{ichnia2026,
+@misc{ichnia2026,
   title       = {Ichnia: From General to Medical Deep Research},
   author      = {{The Ichnia Project Team}},
-  institution = {Ant Group},
   year        = {2026},
-  url         = {https://github.com/AQ-MedAI/Ichnia}
+  eprint      = {2612.34550},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url         = {https://arxiv.org/abs/2612.34550}
 }
 ```

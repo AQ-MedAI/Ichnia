@@ -10,6 +10,7 @@
   <h3>From General to Medical Deep&nbsp;Research</h3>
 
   <p>
+    <a href="https://arxiv.org/abs/2612.34550"><img alt="Paper on arXiv" src="https://img.shields.io/badge/arXiv-2612.34550-B31B1B?style=flat-square&logo=arxiv&logoColor=white"></a>
     <a href="https://huggingface.co/AQ-MedAI/Ichnia"><img alt="Model on Hugging Face" src="https://img.shields.io/badge/Model-AQ--MedAI%2FIchnia-1677FF?style=flat-square&logo=huggingface&logoColor=white"></a>
     <a href="https://huggingface.co/datasets/AQ-MedAI/Ichnia-base-dataset"><img alt="Dataset on Hugging Face" src="https://img.shields.io/badge/Dataset-Ichnia--base--dataset-0EA5E9?style=flat-square&logo=huggingface&logoColor=white"></a>
     <img alt="Python 3.12+" src="https://img.shields.io/badge/Python-3.12%2B-334155?style=flat-square&logo=python&logoColor=white">
@@ -46,6 +47,7 @@ This release includes the `Ichnia-base` weights, a subset of our training trajec
 
 | Resource | Description | Link |
 | --- | --- | --- |
+| **Technical Report** | Ichnia: From General to Medical Deep Research | [arXiv:2612.34550](https://arxiv.org/abs/2612.34550) |
 | **Ichnia-base Weights** | Compact 35B-A3B deep research model (`Qwen3.6-35B-A3B` backbone) | [Hugging Face](https://huggingface.co/AQ-MedAI/Ichnia) · [Download Guide](ckpt/README.md) |
 | **Trajectory Dataset** | `6,309` multi-step tool-use trajectories (`9,572` context segments) in OpenAI / Qwen JSONL format | [Hugging Face](https://huggingface.co/datasets/AQ-MedAI/Ichnia-base-dataset) · [Schema](data/README.md) |
 | **Agent Runtime & Evaluation** | Shared runtime, retrieval/reading tools, local vLLM & remote API evaluation, automated judging, and offline tests | This repository ([`harness/`](harness/), [`deployment/`](deployment/)) |
@@ -115,11 +117,13 @@ This repository is released under the [Apache License 2.0](LICENSE). Please reta
 If Ichnia contributes to your work, please cite our technical report:
 
 ```bibtex
-@techreport{ichnia2026,
+@misc{ichnia2026,
   title       = {Ichnia: From General to Medical Deep Research},
   author      = {{The Ichnia Project Team}},
-  institution = {Ant Group},
   year        = {2026},
-  url         = {https://github.com/AQ-MedAI/Ichnia}
+  eprint      = {2612.34550},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.AI},
+  url         = {https://arxiv.org/abs/2612.34550}
 }
 ```
