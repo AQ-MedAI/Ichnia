@@ -1,0 +1,24 @@
+README.md
+  s_0350458daf2716::t_19b1431b868972 13,50,120,124-127
+README_CN.md
+  s_0350458daf2716::t_19b1431b868972 13,50,120,124-127
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.8.1",
+  "base_commit_sha": "829c7c13172f629ac90778bce16e703d9f14f8c1",
+  "prompts": {},
+  "sessions": {
+    "s_0350458daf2716": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a297e0-21d2-75d1-a88c-bdde5989fec0",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "xinyuanzhu <zhuxinyuan.zxy@antgroup.com>"
+    }
+  },
+  "trace_turns": {
+    "t_19b1431b868972": 6
+  }
+}
